@@ -1,9 +1,8 @@
 - 👋 Hi, I’m Megan Luu
-- 🏫 School: UCLA | Class of 2026
-- 📜 I'm studying Computer Science with a concentration in computer graphics and vision!
-- 👀 I’m interested in project management and machine learning, especially in the entertainment and computer vision industries
-- 🌱 Learning Maya Scripting, Art of Entertainment Design, and interning at NBCUniversal in the IP Security & Technology team
-- CURRENT PROJECT: Crowd Control -- Maya crowd generator in Python
+- 🏫 School: Georgia Tech | Class of 2029
+- 📜 I'm studying Computer Science with a concentration in computer perception and robotics!
+- 👀 I’m interested in deep learning and robotics, especially in the entertainment and computer vision industries
+- 🌱 Learning PLC controls, AI for Robotics, and ML for Trading
 - 📫 How to reach me: mluu1004@ucla.edu or megluu04@gmail.com
 - 😄 Pronouns: she/her
 
